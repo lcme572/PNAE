@@ -1,0 +1,12 @@
+{
+    "name": "Реактор ВВЭР",
+    "description": "",
+    "material_name": "",
+    "calculations": {
+        "hydrotest": {
+            "working_pressure": 16.0,
+            "test_pressure": 20.0
+        }
+    },
+    "metadata": {}
+}
